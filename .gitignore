@@ -1,0 +1,35 @@
+# secrets & local env
+.env
+.env.*
+!.env.example
+**/credentials*.json
+**/secrets.*
+
+# build & deps
+**/target/
+**/node_modules/
+**/dist/
+**/build/
+**/.venv/
+**/__pycache__/
+**/*.pyc
+**/.pytest_cache/
+**/.conda/
+
+# IDE / OS
+.idea/
+.vscode/
+.claude/
+*.iml
+.DS_Store
+Thumbs.db
+
+# logs & temp
+*.log
+*.tmp
+*.swp
+.agent-tools/
+
+# bulky local tools
+A-参考项目/01-讲义/资料/uv-windows/
+**/*.exe

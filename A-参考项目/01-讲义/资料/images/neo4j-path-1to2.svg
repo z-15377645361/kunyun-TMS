@@ -1,0 +1,88 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="980" height="520" viewBox="0 0 980 520">
+  <rect width="980" height="520" fill="#FAFBFC"/>
+  <text x="490" y="36" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#2563EB">变长深度 [*1..2]：从「北京市转运中心」出发</text>
+  <text x="490" y="64" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#6B7280">MATCH (n:OLT {name:"北京市转运中心"})-[*1..2]-&gt;(m)  RETURN n, m</text>
+
+  <!-- hop bands -->
+  <rect x="40" y="90" width="200" height="380" rx="12" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="2"/>
+  <text x="140" y="118" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#1D4ED8">起点 n</text>
+
+  <rect x="260" y="90" width="320" height="380" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="2"/>
+  <text x="420" y="118" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#047857">1 跳到达的 m</text>
+
+  <rect x="600" y="90" width="340" height="380" rx="12" fill="#FFF7ED" stroke="#FED7AA" stroke-width="2"/>
+  <text x="770" y="118" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#C2410C">2 跳到达的 m（示意）</text>
+
+  <!-- start node -->
+  <circle cx="140" cy="280" r="62" fill="#DBEAFE" stroke="#2563EB" stroke-width="4"/>
+  <text x="140" y="268" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#1E40AF">北京市</text>
+  <text x="140" y="290" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#1E40AF">转运中心</text>
+  <text x="140" y="312" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#2563EB">:OLT  n</text>
+
+  <!-- 1-hop nodes -->
+  <circle cx="360" cy="180" r="48" fill="#D1FAE5" stroke="#059669" stroke-width="3"/>
+  <text x="360" y="174" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#065F46">上海市转运</text>
+  <text x="360" y="194" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#047857">:OLT</text>
+
+  <circle cx="480" cy="180" r="48" fill="#D1FAE5" stroke="#059669" stroke-width="3"/>
+  <text x="480" y="174" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#065F46">南京市转运</text>
+  <text x="480" y="194" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#047857">:OLT</text>
+
+  <circle cx="360" cy="360" r="48" fill="#D1FAE5" stroke="#059669" stroke-width="3"/>
+  <text x="360" y="354" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#065F46">昌平区转运</text>
+  <text x="360" y="374" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#047857">:TLT</text>
+
+  <circle cx="480" cy="360" r="48" fill="#D1FAE5" stroke="#059669" stroke-width="3"/>
+  <text x="480" y="354" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#065F46">海淀区转运</text>
+  <text x="480" y="374" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#047857">:TLT</text>
+
+  <!-- 2-hop nodes -->
+  <circle cx="720" cy="180" r="48" fill="#FFEDD5" stroke="#EA580C" stroke-width="3"/>
+  <text x="720" y="174" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#9A3412">浦东新区转运</text>
+  <text x="720" y="194" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#C2410C">:TLT</text>
+
+  <circle cx="860" cy="180" r="48" fill="#FFEDD5" stroke="#EA580C" stroke-width="3"/>
+  <text x="860" y="174" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#9A3412">奉贤区转运</text>
+  <text x="860" y="194" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#C2410C">:TLT</text>
+
+  <circle cx="720" cy="360" r="48" fill="#FFEDD5" stroke="#EA580C" stroke-width="3"/>
+  <text x="720" y="354" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#9A3412">定泗路营业部</text>
+  <text x="720" y="374" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#C2410C">:AGENCY</text>
+
+  <circle cx="860" cy="360" r="48" fill="#FFEDD5" stroke="#EA580C" stroke-width="3"/>
+  <text x="860" y="354" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#9A3412">新龙城营业部</text>
+  <text x="860" y="374" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#C2410C">:AGENCY</text>
+
+  <!-- arrows 1-hop -->
+  <defs>
+    <marker id="arrG" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#059669"/>
+    </marker>
+    <marker id="arrO" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#EA580C"/>
+    </marker>
+  </defs>
+
+  <line x1="198" y1="250" x2="318" y2="195" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <text x="240" y="208" font-family="Consolas, monospace" font-size="11" fill="#047857">1跳</text>
+
+  <line x1="198" y1="255" x2="436" y2="195" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+
+  <line x1="198" y1="310" x2="318" y2="345" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <text x="240" y="348" font-family="Consolas, monospace" font-size="11" fill="#047857">1跳</text>
+
+  <line x1="198" y1="305" x2="436" y2="345" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+
+  <!-- arrows 2-hop -->
+  <line x1="408" y1="180" x2="672" y2="180" stroke="#EA580C" stroke-width="2.5" marker-end="url(#arrO)"/>
+  <text x="540" y="168" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#C2410C">再 1 跳 → 共 2 跳</text>
+
+  <line x1="408" y1="170" x2="816" y2="170" stroke="#EA580C" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrO)"/>
+
+  <line x1="408" y1="360" x2="672" y2="360" stroke="#EA580C" stroke-width="2.5" marker-end="url(#arrO)"/>
+  <text x="540" y="390" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#C2410C">再 1 跳 → 共 2 跳</text>
+
+  <line x1="408" y1="370" x2="816" y2="370" stroke="#EA580C" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrO)"/>
+
+  <text x="490" y="500" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#6B7280">绿色 = 1 跳的 m；橙色 = 再走 1 跳后的 m。图为示意，实际结果以库中出边为准。</text>
+</svg>

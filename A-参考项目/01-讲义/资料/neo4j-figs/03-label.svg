@@ -1,0 +1,27 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="900" height="380" viewBox="0 0 900 380">
+  <rect width="900" height="380" fill="#FAFBFC"/>
+  <text x="450" y="36" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#16A34A">要素② 标签 Label（绿色高亮）</text>
+  <text x="450" y="64" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#6B7280">标签给节点分类，类似“属于哪一类实体”</text>
+
+  <circle cx="170" cy="200" r="62" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="3"/>
+  <circle cx="450" cy="200" r="62" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="3"/>
+  <circle cx="730" cy="200" r="62" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="3"/>
+  <text x="170" y="208" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#4B5563">新龙城营业部</text>
+  <text x="450" y="208" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#4B5563">昌平区转运</text>
+  <text x="730" y="208" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#4B5563">北京市转运</text>
+
+  <!-- green labels -->
+  <rect x="118" y="118" width="104" height="30" rx="8" fill="#16A34A"/>
+  <text x="170" y="139" text-anchor="middle" font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#fff">AGENCY</text>
+  <rect x="414" y="118" width="72" height="30" rx="8" fill="#16A34A"/>
+  <text x="450" y="139" text-anchor="middle" font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#fff">TLT</text>
+  <rect x="696" y="118" width="68" height="30" rx="8" fill="#16A34A"/>
+  <text x="730" y="139" text-anchor="middle" font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#fff">OLT</text>
+
+  <line x1="232" y1="200" x2="388" y2="200" stroke="#D1D5DB" stroke-width="3"/>
+  <line x1="512" y1="200" x2="668" y2="200" stroke="#D1D5DB" stroke-width="3"/>
+
+  <rect x="60" y="290" width="780" height="60" rx="8" fill="#F0FDF4" stroke="#16A34A"/>
+  <text x="450" y="315" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#166534">课程常用标签：AGENCY=营业部 · TLT=二级转运中心 · OLT=一级转运中心</text>
+  <text x="450" y="338" text-anchor="middle" font-family="Consolas, monospace" font-size="14" fill="#15803D">(n:AGENCY)  (n:TLT)  (n:OLT)  一个节点可多标签</text>
+</svg>

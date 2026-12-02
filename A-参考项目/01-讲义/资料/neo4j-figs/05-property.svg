@@ -1,0 +1,34 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+  <rect width="900" height="420" fill="#FAFBFC"/>
+  <text x="450" y="36" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#D97706">要素④ 属性 Property（橙色高亮）</text>
+  <text x="450" y="64" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#6B7280">属性是键值对；节点和关系都可以挂属性</text>
+
+  <circle cx="220" cy="200" r="58" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="3"/>
+  <circle cx="680" cy="200" r="58" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="3"/>
+  <text x="220" y="206" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#4B5563">新龙城营业部</text>
+  <text x="680" y="206" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#4B5563">昌平区转运</text>
+
+  <line x1="278" y1="200" x2="618" y2="200" stroke="#D1D5DB" stroke-width="4"/>
+  <polygon points="618,200 604,193 604,207" fill="#D1D5DB"/>
+  <text x="448" y="188" text-anchor="middle" font-family="Consolas, monospace" font-size="13" fill="#6B7280">IN_LINE</text>
+
+  <!-- node props -->
+  <rect x="120" y="280" width="200" height="90" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="3"/>
+  <text x="220" y="305" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#92400E">节点属性</text>
+  <text x="220" y="328" text-anchor="middle" font-family="Consolas, monospace" font-size="13" fill="#B45309">bid: 100260</text>
+  <text x="220" y="348" text-anchor="middle" font-family="Consolas, monospace" font-size="13" fill="#B45309">name: "新龙城"</text>
+  <text x="220" y="368" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#B45309">phone: "010-..."</text>
+
+  <!-- rel props -->
+  <rect x="360" y="230" width="180" height="70" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="3"/>
+  <text x="450" y="255" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#92400E">关系属性</text>
+  <text x="450" y="278" text-anchor="middle" font-family="Consolas, monospace" font-size="14" fill="#B45309">cost: 189.7</text>
+
+  <!-- target props -->
+  <rect x="580" y="280" width="200" height="70" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="3"/>
+  <text x="680" y="305" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#92400E">节点属性</text>
+  <text x="680" y="328" text-anchor="middle" font-family="Consolas, monospace" font-size="13" fill="#B45309">bid: 90001</text>
+  <text x="680" y="348" text-anchor="middle" font-family="Consolas, monospace" font-size="13" fill="#B45309">name: "昌平区转运"</text>
+
+  <text x="450" y="400" text-anchor="middle" font-family="Consolas, monospace" font-size="14" fill="#92400E">取值：n.bid  n.name  r.cost　　空值：n.address IS NULL</text>
+</svg>
